@@ -1,0 +1,11 @@
+{
+  "CO2 flux (umol m-2 s-1)": {"en": "CO2 flux (μmol m-2 s-1)", "zh": "CO2 通量（μmol m-2 s-1）"},
+  "Warming duration (sec)": {"en": "Warming duration (s)", "zh": "增温持续时间（s）"},
+  "control": {"en": "Control", "zh": "对照"},
+  "+2 deg": {"en": "+2 °C", "zh": "+2 °C"},
+  "+4 deg": {"en": "+4 °C", "zh": "+4 °C"},
+  "NH4+ adjusted for wet weight": {"en": "NH4+ adjusted for wet weight",
+                                   "zh": "NH4+ 校正至湿重"},
+  "Soil carbon response to warming": {"en": "Soil carbon response to warming",
+                                      "zh": "增温对土壤碳的响应"}
+}

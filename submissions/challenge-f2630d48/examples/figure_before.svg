@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" font-family="DejaVu Sans, sans-serif">
+  <rect width="800" height="450" fill="#FFFFFF"/>
+  <text x="40" y="40" font-size="16" font-weight="bold">Soil carbon response to warming</text>
+  <line x1="90" y1="90" x2="90" y2="360" stroke="#222" stroke-width="1.4"/>
+  <line x1="90" y1="360" x2="740" y2="360" stroke="#222" stroke-width="1.4"/>
+  <text x="30" y="220" font-size="12">CO2 flux (umol m-2 s-1)</text>
+  <text x="400" y="395" font-size="12">Warming duration (sec)</text>
+  <rect x="150" y="250" width="60" height="110" fill="#0072B2"/>
+  <rect x="280" y="220" width="60" height="140" fill="#009E73"/>
+  <rect x="410" y="180" width="60" height="180" fill="#D55E00"/>
+  <text x="180" y="420" font-size="12">control</text>
+  <text x="310" y="420" font-size="12">+2 deg</text>
+  <text x="440" y="420" font-size="12">+4 deg</text>
+  <text x="600" y="120" font-size="12">NH4+ adjusted for wet weight</text>
+</svg>

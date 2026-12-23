@@ -1,0 +1,8 @@
+{
+  "filled example dictionary -- replace with the case's own data dictionary": "字段语义/单位/范围来自案例输入时，必须逐字采用，不得改写",
+  "pH": {"semantic": "pH value", "unit": "pH", "range": [0, 14]},
+  "COD": {"semantic": "chemical oxygen demand concentration", "unit": "mg/L", "range": [0, 5000]},
+  "NH3-N": {"semantic": "ammonia nitrogen concentration", "unit": "mg/L", "range": [0, 1000]},
+  "sample_id": {"semantic": "sample identifier", "unit": null, "key": true},
+  "sampling_date": {"semantic": "sampling date", "unit": null}
+}

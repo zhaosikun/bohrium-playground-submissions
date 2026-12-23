@@ -1,0 +1,40 @@
+{
+  "case_id": "example-0101",
+  "note": "备自样例，用于验证流程与自检；不是任何正式测试案例",
+  "figures": [
+    {
+      "id": "mech_overview",
+      "panel_label": "a",
+      "title": "Study design overview",
+      "required_objects": 4,
+      "must_preserve": ["Exposure", "Outcome"],
+      "objects": [
+        {"id": "exposure", "label": "Exposure", "label_zh": "暴露", "role": "primary", "shape": "rounded", "icon": "①"},
+        {"id": "mechanism", "label": "Mechanism", "label_zh": "机制", "role": "secondary", "shape": "rounded", "icon": "②"},
+        {"id": "outcome", "label": "Outcome", "label_zh": "结局", "role": "accent", "shape": "rounded", "icon": "③"},
+        {"id": "confounder", "label": "Confounder", "label_zh": "混杂", "role": "neutral", "shape": "diamond", "icon": "④"}
+      ],
+      "edges": [
+        {"from": "exposure", "to": "mechanism", "label": "activation"},
+        {"from": "mechanism", "to": "outcome", "label": "effect"},
+        {"from": "confounder", "to": "outcome", "style": "dashed", "label": "adjust"}
+      ]
+    },
+    {
+      "id": "mechanism_detail",
+      "panel_label": "b",
+      "title": "Mechanistic detail of the mediating pathway",
+      "required_objects": 3,
+      "must_preserve": ["Mechanism", "Outcome"],
+      "objects": [
+        {"id": "exposure", "label": "Exposure", "label_zh": "暴露", "role": "primary", "shape": "rounded", "icon": "①"},
+        {"id": "mechanism", "label": "Mechanism", "label_zh": "机制", "role": "secondary", "shape": "rounded", "icon": "②"},
+        {"id": "outcome", "label": "Outcome", "label_zh": "结局", "role": "accent", "shape": "rounded", "icon": "③"}
+      ],
+      "edges": [
+        {"from": "exposure", "to": "mechanism", "label": "activation", "emphasis": true},
+        {"from": "mechanism", "to": "outcome", "label": "effect"}
+      ]
+    }
+  ]
+}

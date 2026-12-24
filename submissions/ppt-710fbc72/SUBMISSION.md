@@ -28,15 +28,15 @@
 
 ## 好效果
 
-**做过的验证**（示例模板 `examples/academic_template.pptx`：16:9、11 个版式、主题字体 Calibri、10 个主题色；内容来自 `examples/paper_excerpt.md`）：
+**做过的验证**（模板由 `examples/make_example_template.py` 在运行时构造：16:9、11 个版式、主题字体 Calibri、10 个主题色；内容来自 `examples/paper_excerpt.md`）：
 
 | 验证项 | 结果 |
 |---|---|
 | 模板解析 | 11 个版式、主题字体 `major=Calibri / minor=Calibri`、10 个主题色 |
 | 套模板生成 | 6 页：封面用 `Title Slide`，正文页用 `Title and Content` |
-| 继承校验 | 8 项全部 pass（页面尺寸一致、版式来自模板、无字体覆盖、无颜色覆盖、无越界、字号达标） |
+| 继承校验 | 8 项全部 pass（页面尺寸一致、版式来自模板、无字体覆盖、无颜色覆盖、无越界、字号达标、模板未改、页数一致） |
 | 负向对照 | 故意不继承的 deck 被 4 项检出：`same_page_size`、`theme_font_inherited_or_matched`、`theme_color_inherited_or_matched`、`font_floor` |
-| 模板保全 | 模板文件未被修改 |
+| 模板保全 | 模板文件未被修改；自测生成的模板用完即删，包内不含任何 `.pptx` |
 | 导出 | 环境无 LibreOffice，`pdf=false` 且记录 `libreoffice_not_found`，未伪造 PDF |
 
 示意输出（**自备样例，不是任何正式案例结果**）：

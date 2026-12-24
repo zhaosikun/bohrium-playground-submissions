@@ -40,19 +40,30 @@ python scripts/apply_template.py --template template.pptx --paper paper.md --out
 | `layout_diff.json` | 逐页占位符映射、兜底记录、未通过项、PDF 导出情况 |
 | `render_log.txt` | 模板名、主题字体、页数、导出结果 |
 
-## 4. 自测（可复现）
+## 4. 自测（可复现，包内不留二进制文件）
+
+提交包只允许文本资源，因此示例模板不随包分发，而是在运行时构造：
 
 ```bash
-# 重新生成示例模板
+# 构造示例模板（默认写进 examples/_build，用后自动删除）
 python examples/make_example_template.py
 
 # 正常路径：应全部通过
-python scripts/apply_template.py --template examples/academic_template.pptx \
-    --paper examples/paper_excerpt.md --out ./out
+python examples/run_example.py
 
 # 负向对照：故意不继承模板，应被检出
-python benchmarks/negative_control.py --out ./out_negative
+python benchmarks/negative_control.py
 ```
+
+需要手工保留一份模板做交互实验时：
+
+```bash
+python examples/make_example_template.py --out /tmp/academic_template.pptx
+python scripts/apply_template.py --template /tmp/academic_template.pptx \
+    --paper examples/paper_excerpt.md --out /tmp/out
+```
+
+`examples/academic_template.pptx` **不在包内**：若提交包出现 `.pptx`，平台预检会判为不支持的资源类型并拒收。
 
 ## 5. 接入 `result.json`
 
